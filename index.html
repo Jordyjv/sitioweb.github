@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title> Microsoft Excel</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#eaf7f0;
+}
+
+/* BANNER */
+.banner video{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+/* MENÚ */
+nav{
+    background:#a9eaab;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+/* SECCIONES */
+section{
+    display:none;
+    padding:30px;
+    background:white;
+    margin:25px;
+    border-radius:12px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+section h2{
+    color:#97ba99;
+    text-align:center;
+}
+
+/* CONTENIDO CENTRADO */
+.contenido-centrado{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.contenido-centrado img{
+    width:100%;
+    max-width:500px;
+    margin-top:20px;
+    border-radius:10px;
+}
+</style>
+
+<script>
+
+function mostrarSeccion(id){
+    let secciones=document.querySelectorAll("section");
+    secciones.forEach(sec=>sec.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+</script>
+</head>
+
+<body>
+
+<div id="contenido" style="display:block;">
+
+
+<!-- BANNER -->
+<div class="banner">
+<video autoplay muted loop>
+    <source src="banner.mp4" type="video/mp4">
+</video>
+</div>
+
+<!-- MENÚ -->
+<nav>
+<a href="#" onclick="mostrarSeccion('inicio')">Inicio</a>
+<a href="#" onclick="mostrarSeccion('excel')">Microsoft Excel</a>
+<a href="#" onclick="mostrarSeccion('academica')">Gestión Académica</a>
+<a href="#" onclick="mostrarSeccion('financiera')">Gestión Financiera</a>
+<a href="#" onclick="mostrarSeccion('juegos')">Juegos Interactivos</a>
+<a href="#" onclick="mostrarSeccion('conclusiones')">Conclusiones</a>
+</nav>
+
+<!-- INICIO -->
+<section id="inicio" style="display:block;">
+<h2>Inicio</h2>
+<div style="display: flex; justify-content: center;">
+<p style="text-align: justify; width: 50%;">
+Esta página ha sido creada como proyecto de grado con el propósito de demostrar <br>el uso de Microsoft Excel como una herramienta educativa fundamental para la gestión académica y financiera en estudiantes de Bachillerato.<br>
+A través de este sitio, podrás conocer cómo Excel contribuye a la organización de información,<br> el control de calificaciones, la elaboración de presupuestos y el desarrollo de habilidades digitales esenciales para la vida estudiantil y personal.<br>
+Te invitamos a explorar cada una de las secciones, donde encontrarás contenido informativo, recursos <br>audiovisuales y actividades interactivas diseñadas para fortalecer el aprendizaje de manera clara y práctica.<br>
+</p>
+</div>
+<div class="contenido-centrado">
+<img src="uso.jpg" alt="Uso de Excel en educación">
+<img src="uso2.jpg" alt="Uso de Excel en educación">
+</div>
+</section>
+
+<!-- MICROSOFT EXCEL (SE QUEDA IGUAL) -->
+<section id="excel">
+<h2>Microsoft Excel</h2>
+<p>
+Excel es un programa informático desarrollado por Microsoft y forma
+parte de Office que es una suite que incluye otros programas como
+Word y PowerPoint.
+Excel se distingue porque nos permite trabajar con datos numéricos.
+A diferencia de un procesador de palabras, como Microsoft Word, en
+Excel los datos están organizados en columnas y filas las cuales darán
+forma a las celdas donde ingresamos nuestros datos.
+Con los números que almacenamos en las celdas de Excel podremos
+realizar cálculos aritméticos básicos y también podremos aplicar
+funciones matemáticas de mayor complejidad, o utilizar funciones
+estadísticas.
+De esta manera, nuestro trabajo con números se facilita en gran medida
+ya que Excel nos permite analizar los datos fácilmente y generar
+reportes con herramientas como gráficos y tablas dinámicas.
+</p>
+<div class="contenido-centrado">
+<img src="excel.jpg" alt="excel" style="width: 80%; height: auto; max-width: 400px; margin: 20px auto;">
+</div>
+<div class="contenido-centrado">
+    <h2>USO DEL MICROSOFT EXCEL</h2>
+<video width="80%" controls>
+    <source src="youtu.mp4" type="video/mp4"> 
+</video>
+</div>
+</section>
+
+<!-- GESTIÓN ACADÉMICA -->
+<section id="academica">
+  <h2>Gestión Académica</h2>
+  <div style="display: flex; justify-content: space-between; padding: 0 20px;">
+    <p style="text-align: justify; width: 45%; margin-right: 20px;"> 
+      La gestión académica con Excel permite a los estudiantes organizar de forma sencilla su información escolar, como calificaciones, tareas, horarios y asistencia.<br> 
+      A través de hojas de cálculo, es posible llevar un control ordenado del rendimiento académico y obtener resultados automáticos que facilitan el seguimiento del progreso estudiantil. <br>
+      El uso de Excel ayuda a mejorar la planificación del estudio, identificar áreas de mejora y desarrollar habilidades digitales importantes para la vida académica y profesional, convirtiéndose en una herramienta práctica y accesible para el aprendizaje.
+    </p>
+    <div style="width: 45%;">
+      <img src="aca.jpg" alt="gestion academica" style="width: 80%; height: auto;">
+    </div>
+  </div>
+  <br>
+  <br>
+  <div class="contenido-centrado">
+    <h2>EJERCICIOS DE MICROSOFT EXCEL</h2>
+<video width="80%" controls>
+    <source src="video2.mp4" type="video/mp4"> 
+</video>
+</div>
+</section>
+
+<!-- GESTIÓN FINANCIERA -->
+<section id="financiera">
+<h2>Gestión Financiera</h2>
+<div style="display: flex; justify-content: center;">
+<p style="text-align: justify; width: 50%;">
+La gestión financiera es el proceso de organizar, controlar y administrar el dinero de manera responsable, <br>con el fin de cubrir necesidades, evitar gastos innecesarios y alcanzar metas económicas. <br>Incluye acciones como planificar ingresos, registrar gastos, ahorrar y tomar decisiones financieras conscientes.<br>
+</p>
+</div>
+<div class="contenido-centrado">
+<img src="finan.jpg" alt="financiera" style="width: 80%; height: auto; max-width: 400px; margin: 20px auto;">
+</div>
+</section>
+
+<!-- JUEGOS -->
+<section id="juegos">
+<h2>Juegos Interactivos</h2>
+<p>
+Refuerza tus conocimientos mediante actividades interactivas 
+</p>
+<iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="450" height="600" frameborder="0" src="https://es.educaplay.com/juego/27342399-excel_cal_mas_temel_kelimeler.html"></iframe>
+<iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="450" height="600" frameborder="0" src="https://es.educaplay.com/juego/27342558-excel_essentials_memory_match.html"></iframe>
+<iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen width="450" height="600" frameborder="0" src="https://es.educaplay.com/juego/27342600-excel_essentials_crossword.html"></iframe>
+</section>
+
+<!-- CONCLUSIONES -->
+<section id="conclusiones">
+<h2>Conclusiones</h2>
+<p>
+En conclusión, Microsoft Excel es una herramienta útil y accesible para los estudiantes de bachillerato, ya que les permite organizar su información académica y financiera de manera sencilla.<br> A través de Excel, los estudiantes pueden llevar un mejor control de sus calificaciones, tareas y gastos, lo que contribuye a una mejor planificación y organización en su vida diaria.
+El uso de Excel fomenta la responsabilidad, el orden y el desarrollo de habilidades digitales, preparando a los estudiantes para enfrentar los retos académicos y personales, <br>tanto en el colegio como en su futuro educativo y profesional.<br>
+</p>
+<div class="contenido-centrado">
+    <img src="conclu.jpg" alt="conclu" style="width: 80%; height: auto; max-width: 400px; margin: 20px auto;">
+</div>
+</section>
+
+</div>
+</body>
+</html>
